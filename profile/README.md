@@ -1,48 +1,51 @@
-# Prawo i Pięść
+<div align="center">
 
-**Prawo i Pięść** is an organization dedicated to building modern, scalable, and high-performance web infrastructure solutions.
+# ⚖️ Prawo i Pięść
 
-We develop **Antiginx** - a powerful web platform consisting of a modular architecture designed for performance, reliability, and developer experience.
+**Engine • Backend • Frontend**
 
-## 🚀 Our Projects
+[![Go](https://img.shields.io/badge/Go-Core_Services-00ADD8?logo=go&logoColor=white)](#technology-overview)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-3178C6?logo=typescript&logoColor=white)](#technology-overview)
+[![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)](#technology-overview)
 
-### Antiginx Platform
+[![Status](https://img.shields.io/badge/Status-Active-success)](#)
+[![Contributions](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](#collaboration)
 
-A comprehensive web platform built with modern technologies:
+</div>
 
-- **🔧 Engine** - The core processing engine written in Go for high-performance operations
-- **🖥️ Frontend** - Modern TypeScript-based user interface for seamless interactions
-- **⚙️ Backend** - Robust Go-based API server handling business logic and data management
+<br>
 
-## 🛠️ Technology Stack
+## 🚀 About the Organization
 
-| Component | Technology |
-|-----------|------------|
-| Engine | Go |
-| Backend | Go |
-| Frontend | TypeScript |
+**Prawo i Pięść** builds and evolves the **Antiginx** platform as a modular ecosystem composed of three core repositories:
 
-## 📦 Repositories
+- **[engine-antiginx](https://github.com/prawo-i-piesc/engine-antiginx)** — core engine and domain processing
+- **[backend-antiginx](https://github.com/prawo-i-piesc/backend-antiginx)** — API layer, integrations, and server-side logic
+- **[frontend-antiginx](https://github.com/prawo-i-piesc/frontend-antiginx)** — landing page, user dashboard, and admin panel
 
-Explore our repositories:
+Our mission is to deliver software that is **reliable, scalable, secure, and maintainable** — with engineering quality at every stage of growth.
 
-- [**engine-antiginx**](https://github.com/prawo-i-piesc/engine-antiginx) - Core processing engine
-- [**backend-antiginx**](https://github.com/prawo-i-piesc/backend-antiginx) - API server and business logic
-- [**frontend-antiginx**](https://github.com/prawo-i-piesc/frontend-antiginx) - User interface application
+<br>
 
-## 🤝 Contributing
+## 🛠️ Technology Overview
 
-We welcome contributions from the community! Each repository has its own contribution guidelines. Feel free to:
+- **Go** — powers the core services (engine and backend) with performance and stability
+- **TypeScript** — drives a modern, scalable, and type-safe frontend experience
+- **Next.js** — enables server-side rendering and optimized React development
+- **Docker** — ensures consistent environments and efficient deployment workflows
+- **Professional engineering workflow** — code review, clean standards, and iterative delivery
 
-- Submit issues and bug reports
-- Propose new features
-- Create pull requests
-- Improve documentation
+<br>
 
-## 📄 License
+## 🤝 Collaboration
 
-Our projects are open source. Check individual repositories for specific license information.
+We welcome meaningful contributions and technical discussions.
 
----
+If you'd like to collaborate:
 
-**Built with ❤️ by the Prawo i Pięść team**
+- open an **Issue** in the relevant repository
+- submit a **Pull Request** with a clear technical scope
+- include business context, expected behavior, and implementation notes
+- follow clean code and review-ready standards
+
+Let’s build Antiginx with precision — together.
